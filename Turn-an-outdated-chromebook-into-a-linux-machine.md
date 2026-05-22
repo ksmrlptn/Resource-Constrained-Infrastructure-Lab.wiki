@@ -1,5 +1,3 @@
-## Turn an outdated chromebook into a linux machine
-
 **Phase 1:** Remove physical write-protect screw
 _this step helps_
 https://www.ifixit.com/Guide/Lenovo+11e+ThinkPad+Chromebook+Write-Protect+Screw+Removal/149879
@@ -51,7 +49,7 @@ and added this **"intel_idle.max_cstate=1"** to the last entry of **"option"**
 
 voila! I have now an archlinux machine running on my outdated chromebook.
 
-_**commentary**_
+**commentary:**
 I want to use debian but I am already starting to get comfortable with archlinux. ubuntu was the first system we use during my college days.
 some commands in command line interface were the same, they differ in package manager. arch base uses pacman, debian base uses apt, red hat base uses yum and dnf, and there are those with independent package management like gentoo uses portage, opensuse uses zypper, those modern built from scratch like nixos uses nix, void uses xbps, and alpine uses apk. termux uses pkg.
 
