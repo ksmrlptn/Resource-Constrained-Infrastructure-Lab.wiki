@@ -7,6 +7,7 @@ https://www.ifixit.com/Guide/Lenovo+11e+ThinkPad+Chromebook+Write-Protect+Screw+
 ***
 
 **Phase 2:** Boot to developer mode
+
 step 1: while the device is off, press **esc + refresh** (circular arrow key) and then tap power button.
 
 step 2: press **ctrl + D** once you see a recovery screen saying "Chrome OS is missing or damage" and _don't panic._
@@ -18,6 +19,7 @@ step 4: the device will wipe itself and reboot. it will take 5 mins.
 ***
 
 **Phase 3:** Run a firmware script
+
 step 1: connect to a wifi but do not sign in, just use a guest account.
 
 step 2: press **ctrl + alt + T** to pull up Chrome OS command line terminal
@@ -29,6 +31,7 @@ step 4: type or paste this script: `curl -LO mrchromebox.tech/firmware-util.sh &
 ***
 
 **Phase 4:** Custom UEFI firmware installation
+
 step 1: look for install/update full ROM firmware
 
 step 2: the script will ask you to save a back up (it's important to say yes and have a back up just in case. you should have a spare usb flash drive) or if you don't want a back up, you can say no and just continue.
@@ -44,6 +47,7 @@ https://docs.mrchromebox.tech/docs/firmware/
 ***
 
 **Phase 5:** Linux installation
+
 step 1: download an iso file of your chosen linux os
 
 step 2: using a separate laptop, use a balena etcher or rufus to flash the linux iso file to the usb flash drive
